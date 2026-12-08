@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-test.describe('Login Tests', () => {
+test.describe('Login Test', () => {
   
   test('load home page', async ({ page }) => {
     await page.goto('/login');

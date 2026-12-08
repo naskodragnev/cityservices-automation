@@ -15,5 +15,5 @@ The tests goal is to locate the 'invalid username or password' element that only
 Thus the inout data is incorrect and test is successful.
 
 
-Screenshot configuration is turned on in playwright.config.ts so it makes a screenshot for every test result.
+Configuration for screenshots is turned on in playwright.config.ts so it makes a screenshot for every test result.
 Screenshots can be check per test in test-results folder.

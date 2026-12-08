@@ -12,7 +12,7 @@ The test 'login.spec.ts' oerforms 3 tests:
 -Third test verifies that incorrect input data for email or password throws an error.
 Locates the email and password elements and inputs data than locates the button elements and performs a click action.
 The tests goal is to locate the 'invalid username or password' element that only shows if input data is incorrect.
-Thus the inout data is incorrect and test is successful.
+Thus the input data is incorrect and test is successful.
 
 
 Configuration for screenshots is turned on in playwright.config.ts so it makes a screenshot for every test result.
